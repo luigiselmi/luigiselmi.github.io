@@ -210,7 +210,7 @@ Last update: November 26th, 2026.
 #### Seismology  
 [Cerveny - Seismic Ray Theory](http://sw3d.cz/papers/a01vc1.htm)  
 [Porter - A Beginner’s Guide to Fragility, Vulnerability, and Risk](https://www.sparisk.com/pubs/Porter-beginners-guide.pdf)  
-[Baker - Introduction to Probabilisti Seismic Hazard Analysis](https://www.jackwbaker.com/Publications/Baker_(2013)_Intro_to_PSHA_v2.pdf)  
+[Baker - Introduction to Probabilistic Seismic Hazard Analysis](https://www.jackwbaker.com/Publications/Baker_(2013)_Intro_to_PSHA_v2.pdf)  
 
 
 ### Mathematical and Computational Physics
