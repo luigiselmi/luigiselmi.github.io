@@ -7,7 +7,7 @@ permalink: /antilibrary
 
 I am addicted to science and technology and I am collecting textbooks that have been made available online for free by their authors. I will never be able to read all of them but, as Umberto Eco who coined the term *[antilibrary](https://en.wikipedia.org/wiki/Antilibrary)* once said, a collection of books is not meant to show what we know but what we will be able to know.
 
-Last update: November 26th, 2026.   
+Last update: December 2nd, 2026.   
 
 # Subject Index  
 
@@ -188,6 +188,7 @@ Last update: November 26th, 2026.
 [Webb - Introduction to Oceanography](https://rwu.pressbooks.pub/webboceanography/)  
 [Marshall - Oceanography: An Observer's Guide](https://ian.umces.edu/publications/oceanography-an-observers-guide/)  
 [Abernathey - Introduction to Physical Oceanography](https://rabernat.github.io/intro_to_physical_oceanography/intro.html)  
+[Segar - Introduction to Ocean Sciences, 6th Ed.](https://geo.libretexts.org/Courses/American_Meteorological_Society/Introduction_to_Ocean_Sciences_6e_(Segar))  
 
 #### Earth Observation and Remote Sensing  
 [ESRI - The ArcGIS Imagery Book](https://learn.arcgis.com/en/arcgis-imagery-book/)  
