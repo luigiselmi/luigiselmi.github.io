@@ -172,6 +172,7 @@ Last update: December 2nd, 2026.
 [Greenshields et al. - Notes on Computational Fluid Dynamics: General Principles](https://doc.cfd.direct/notes/cfd-general-principles/)  
 [Herbert - An Introduction to Fluid Turbulence](https://perso.ens-lyon.fr/corentin.herbert/docs/turbulence_course.pdf)  
 [Flierl, Ferrari - Turbulence in the Ocean and Atmosphere](https://ocw.mit.edu/courses/12-820-turbulence-in-the-ocean-and-atmosphere-spring-2007/)  
+[Deville - An Introduction to the Mechanics of Incompressible Fluids](https://link.springer.com/book/10.1007/978-3-031-04683-4)  
 
 #### Inverse Theory
 [Rodgers - Inverse Methods for Atmospheric Sounding: Theory and Practice](https://library.wmo.int/index.php?lvl=notice_display&id=12279)  
@@ -243,6 +244,7 @@ Last update: December 2nd, 2026.
 [Kleinert - Path Integrals in Quantum Mechanics, Statistics, Polymer Physics, and Financial Markets](https://hagenkleinert.de/documents/pi/HagenKleinert_PathIntegrals.pdf)  
 [Yamazaki - Geometries of Quantum Field Theories](https://arxiv.org/abs/2609.28210)  
 [Idema - Introduction to Quantum Mechanics](https://interactivetextbooks.tudelft.nl/introduction-to-quantum-mechanics/index.html)  
+[Freericks - Quantum Mechanics Done Right](https://link.springer.com/book/10.1007/978-3-031-87845-9)  
 
 ### Thermodynamics and Statistical Physics
 [Goodstein - States of Matter](http://xn--webducation-dbb.com/book-states-of-matter-by-david-l-goodstein-pdf/)  
