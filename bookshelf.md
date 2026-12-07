@@ -7,7 +7,7 @@ permalink: /antilibrary
 
 I am addicted to science and technology and I am collecting textbooks that have been made available online for free by their authors. I will never be able to read all of them but, as Umberto Eco who coined the term *[antilibrary](https://en.wikipedia.org/wiki/Antilibrary)* once said, a collection of books is not meant to show what we know but what we will be able to know.
 
-Last update: December 3rd, 2026.   
+Last update: December 7th, 2026.   
 
 # Subject Index  
 
@@ -213,6 +213,7 @@ Last update: December 3rd, 2026.
 [Cerveny - Seismic Ray Theory](http://sw3d.cz/papers/a01vc1.htm)  
 [Porter - A Beginner’s Guide to Fragility, Vulnerability, and Risk](https://www.sparisk.com/pubs/Porter-beginners-guide.pdf)  
 [Baker - Introduction to Probabilistic Seismic Hazard Analysis](https://www.jackwbaker.com/Publications/Baker_(2013)_Intro_to_PSHA_v2.pdf)  
+[Elliott, Gruetzner - Understanding Past Earthquakes](https://link.springer.com/book/10.1007/978-3-031-73580-6)  
 
 
 ### Mathematical and Computational Physics
