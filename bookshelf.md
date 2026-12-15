@@ -420,7 +420,7 @@ Last update: December 15th, 2026.
 [Sochi - Solutions of Exercises of Introduction to Differential Geometry of Space Curves and Surfaces](https://www.researchgate.net/publication/382142907_Solutions_of_Exercises_of_Introduction_to_Differential_Geometry_of_Space_Curves_and_Surfaces)  
 
 #### Topology
-[Ghrist - Elementary Applied Topology](https://www2.math.upenn.edu/~ghrist/notes.html)  
+[Ghrist - Elementary Applied Topology](https://www2.math.upenn.edu/~ghrist/books/)  
 [Morris - Topology without tears](https://www.topologywithouttears.net/)  
 [Hatcher - Algebraic Topology](https://pi.math.cornell.edu/~hatcher/)  
 [Bradley et al. - Topology: A Categorical Approach](https://topology.mitpress.mit.edu/)  
