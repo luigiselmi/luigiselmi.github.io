@@ -7,7 +7,7 @@ permalink: /antilibrary
 
 I am addicted to science and technology and I am collecting textbooks that have been made available online for free by their authors. I will never be able to read all of them but, as Umberto Eco who coined the term *[antilibrary](https://en.wikipedia.org/wiki/Antilibrary)* once said, a collection of books is not meant to show what we know but what we will be able to know.
 
-Last update: December 15th, 2026.   
+Last update: December 18th, 2026.   
 
 # Subject Index  
 
@@ -146,7 +146,8 @@ Last update: December 15th, 2026.
 [Lalic, Eitzinger, Foken, Weidinger - Micrometeorological Measurements - An Introduction for Beginners](https://link.springer.com/book/10.1007/978-3-032-03884-5)  
 [Fujita - The Downburst, Microburst, and Macroburst](https://swco-ir.tdl.org/items/500757a4-6919-4c78-a19d-6e16f7327653)  
 [Air Weather Service - The Use of the Skew T, Log P Diagram in Analysis and Forecasting](https://apps.dtic.mil/sti/html/tr/ADA221842/index.html)   
-[Pielke - Hurricanes: their Nature and Impacts on Society](Pielke - Hurricanes - Their Nature and Impacts on Society)
+[Pielke - Hurricanes: their Nature and Impacts on Society](Pielke - Hurricanes - Their Nature and Impacts on Society)  
+[WMO - Guidelines for RGB Composite Recipes from Geostationary Meteorological Imagers](https://library.wmo.int/idurl/4/69999)  
 
 ##### Agrometeorology
 [Lalic, Eitzinger, Dalla Marta, Orlandini, Firanj Sremac, Pacher - Agricultural Meteorology and Climatology](https://books.fupress.com/catalogue/agricultural-meteorology-and-climatology/3808)  
@@ -208,6 +209,7 @@ Last update: December 15th, 2026.
 [Paperin - Cloud Structures](https://www.brockmann-consult.de/CloudStructures/introduction.htm)  
 [WMO - Handbook on Use of radio spectrum for meteorology: Weather, climate, water and related environmental applications](https://library.wmo.int/records/item/55658-handbook-on-use-of-radio-spectrum-for-meteorology)  
 [Corley - First Principles of Geospatial Computer Vision](https://geospatialml.com/book/)  
+[Prota, Savoia, Ponzo - Linee guida per l’utilizzo dei dati interferometrici satellitari ai fini dell’interpretazione del comportamento strutturale delle costruzioni](https://www.reluis.it/divulgazione/pubblicazioni/4383/linee-guida-dati-satellitari/)  
 
 #### Seismology  
 [Cerveny - Seismic Ray Theory](http://sw3d.cz/papers/a01vc1.htm)  
