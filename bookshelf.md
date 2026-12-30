@@ -611,6 +611,7 @@ Last update: December 30th, 2026.
 [Risi, Tang, Ha, Miikkulainen - Neuroevolution: Harnessing Creativity in AI Agent Design](https://neuroevolutionbook.com/)  
 [Carlone, Kim, Barfoot, Cremers, Dellaert - SLAM Handbook: From Localization and Mapping to Spatial Intelligence](https://asrl.utias.utoronto.ca/~tdb/slam/)  
 [McShane, Nirenburg, English - Agents in the Long Game of AI: Computational Cognitive Modeling for Trustworthy, Hybrid AI](https://direct.mit.edu/books/oa-monograph/5833/Agents-in-the-Long-Game-of-AIComputational)  
+[Rovai - Edge AI Engineering: Hands-on with the Raspberry Pi](https://mjrovai.github.io/EdgeML_Made_Ease_ebook/)  
 
 #### Machine Learning
 [Daume’ III - A Course in Machine Learning](http://ciml.info/)  
