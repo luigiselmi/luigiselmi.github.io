@@ -7,7 +7,7 @@ permalink: /antilibrary
 
 I am addicted to science and technology and I am collecting textbooks that have been made available online for free by their authors. I will never be able to read all of them but, as Umberto Eco who coined the term *[antilibrary](https://en.wikipedia.org/wiki/Antilibrary)* once said, a collection of books is not meant to show what we know but what we will be able to know.
 
-Last update: December 18th, 2026.   
+Last update: December 30th, 2026.   
 
 # Subject Index  
 
@@ -646,6 +646,8 @@ Last update: December 18th, 2026.
 [Hutter, Kotthoff, Vanschoren, eds - Automated Machine Learning](https://link.springer.com/book/10.1007/978-3-030-05318-5)  
 [Brunton, Kutz - Data-Driven Science & Engineering, 2nd Edition](https://databookuw.com/databookV2.pdf)  
 [Ghrist - The Mathematics of Machine Intelligence](https://www2.math.upenn.edu/~ghrist/books/)  
+[Janapa Reddi - Introduction to Machine Learning Systems](https://mlsysbook.ai/vol1/)  
+[Janapa Reddi - Scaling Machine Learning Systems](https://mlsysbook.ai/vol2/)  
 
 #### Neural Networks, Deep Learning, and Reinforcement Learning
 [Goodfellow et al. - Deep Learning Book](https://www.deeplearningbook.org/)  
